@@ -143,6 +143,75 @@ Recuérdame estas reglas si ves que me las estoy saltando:
 - Proyecto práctico inicial ✅
 - Directos 🔄 1/4 vistos _(opcionales)_
 
+**Ingeniería de software** ⏳
+- Ciclo de vida del desarrollo de software
+- Análisis de Requisitos
+- Spec Driven Development
+- Paradigmas de Programación
+- Buenas Prácticas y Principios de Diseño
+
+**Arquitectura de software** ⏳
+- Fundamentos de Clean Architecture
+- Ejemplo guiado: préstamo de biblioteca
+- Reto: aprobación de gastos y solución
+
+**Fundamentos de la IA** ⏳
+- Introducción a la IA
+- IA generativa
+- Prompting y multimodalidad
+- AI Frameworks
+- Estado del arte actual y tendencias
+- IA responsable
+
+**Herramientas** ⏳
+- IDEs: VS Code + Copilot avanzado
+- Copilot dentro de GitHub
+- MVP con IA
+- Warp
+- Revisión de código con IA usando CodeRabbit
+- _(Opcionales: Otros IDEs, OpenCode, diseño visual, n8n, Codex, Claude, modelos locales...)_
+
+**Flujo de desarrollo con IA** ⏳
+- Desarrollo de software en la era de los agentes
+- Contexto, capacidades y extensiones para agentes
+- Integración de APIs y plataformas IA populares
+
+**Calidad** ⏳
+- Testing
+- Code Smells, refactor y deuda
+- Métricas, coverage y complejidad
+- Observabilidad con Sentry
+- Seguridad + ENV + OWASP Top 10
+
+**Infraestructura y Cloud** ⏳
+- DevOps y CI/CD
+- Cloud computing
+- Bases de datos
+- Contenerización
+- LangChain con Python
+- LLMOps
+- Multi-Agents
+
+**Seguridad** ⏳
+- Introducción al desarrollo seguro
+- OWASP Top 10 Web Security (2025)
+- OWASP Top 10 API Security (2023)
+- OWASP GenAI LLM Top 10 (2026)
+- Metodologías de desarrollo seguro
+- Prácticas de codificación segura
+- Uso de la IA en el Desarrollo Seguro
+
+**Desarrollo potenciado por IA** ⏳
+- Proyecto front: Web ecommerce con React y Vite
+- Proyecto mobile: App desde prototipo al consumo de APIs
+- Proyecto backend: API con OpenAPI, Express y PostgreSQL
+- Proyecto IA: CLI interactivo con búsquedas web en tiempo real
+- Práctica: Desarrollo Moderno con IA
+
+**[Bonus] Productividad, desarrollo profesional y estrategia** ⏳ _(todo optativo)_
+
+**Proyecto Final (TFM)** ⏳
+
 ### roadmap-retos-programacion (Python)
 
 **Fundamentos (00–10)** ✅ Completados
