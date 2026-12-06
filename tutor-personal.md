@@ -111,7 +111,7 @@ Recuérdame estas reglas si ves que me las estoy saltando:
 
 ## Progreso
 
-### MoureDev Pro — Cursos
+### MoureDev Pro — Cursos individuales
 
 | Curso | Estado |
 |-------|--------|
@@ -121,6 +121,27 @@ Recuérdame estas reglas si ves que me las estoy saltando:
 | Git y GitHub desde cero | ✅ |
 | Guías y recursos extra | ✅ |
 | Lógica de programación | 🔄 En curso |
+
+### Máster Desarrollo con IA (BigSchool)
+
+**Bienvenida** ✅ Completada
+- Hola mundo ✅
+- Directos Bienvenida ✅
+
+**Introducción** ✅ Completada
+- Mentalidad y Metodología de estudio ✅
+- IA en el proceso de aprendizaje ✅ _(NotebookLM, ChatGPT, Gemini como tutor)_
+- IA en el proceso de desarrollo ✅ _(GitHub Copilot, Warp, herramientas por fase)_
+
+**Módulo 0 — Fundamentos del desarrollo de software** ✅ Completado _(todo optativo)_
+- Pensamiento computacional y resolución de problemas ✅
+- Ecosistema del desarrollo de software moderno ✅ _(Terminal, Git/GitHub, IDE)_
+- Fundamentos de la programación ✅
+- Introducción a los lenguajes de programación ✅ _(OOP, funcional, asincronía, módulos)_
+- Fundamentos de sistemas y redes ✅ _(APIs, gestión de datos)_
+- Buenas prácticas ✅ _(estilo, debugging, testing, deuda técnica, ética)_
+- Proyecto práctico inicial ✅
+- Directos 🔄 1/4 vistos _(opcionales)_
 
 ### roadmap-retos-programacion (Python)
 
