@@ -222,17 +222,9 @@ Recuérdame estas reglas si ves que me las estoy saltando:
 
 > 💡 Durante el ejercicio 23 (Singleton) surgió interés en profundizar en patrones de diseño.
 
-**Principios SOLID (26–30)** 🔄 En curso
+**Principios SOLID (26–30)** ✅ Completados
 
-| # | Tema | Estado |
-|---|------|--------|
-| 26 | SOLID SRP | 🔜 |
-| 27 | SOLID OCP | 🔜 |
-| 28 | SOLID LSP | 🔜 |
-| 29 | SOLID ISP | 🔜 |
-| 30 | SOLID DIP | 🔜 |
-
-**Avanzados (31–50)** ⏳ Pendiente
+**Avanzados (31–50)** 🔄 En curso
 
 > Actualizar tras cada sesión.
 
